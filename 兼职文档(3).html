@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>notepad</title>
+</head>
+<style type="text/css">
+ol,ul{
+display:block;
+list-style-type:none;
+margin:3px;
+}
+</style><body>
+<div>&lt;!DOCTYPE html&gt;<br>
+&lt;html&gt;<br>
+&lt;head&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;title&gt;&#25105;&#30340;&#20860;&#32844;&#35760;&#36134;&lt;/title&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;style&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; body { font-family: sans-serif; padding: 20px; background: #f0f2f5; }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .entry { background: white; margin-bottom: 15px; padding: 15px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .date { font-weight: bold; color: #1890ff; margin-bottom: 5px; display: block; }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .location { color: #666; margin-bottom: 10px; display: block; }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .amount { float: right; font-weight: bold; color: #f5222d; }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .img-container { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .img-container img { width: 100%; margin-top: 10px; border-radius: 4px; }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .show-btn { background: #e6f7ff; border: 1px dashed #91d5ff; padding: 10px; text-align: center; cursor: pointer; margin-top: 10px; }<br>
+&nbsp;&nbsp;&nbsp; &lt;/style&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+<br>
+&lt;h2&gt;&#128248; &#25105;&#30340;&#20860;&#32844;&#35760;&#36134;&#26412;&lt;/h2&gt;<br>
+&lt;p&gt;&lt;i&gt;&#28857;&#20987;&#8220;&#26597;&#30475;&#29616;&#22330;&#22270;&#8221;&#23637;&#24320;&#22270;&#29255;&lt;/i&gt;&lt;/p&gt;<br>
+<br>
+&lt;!-- &#20363;&#23376;&#24320;&#22987; (&#22797;&#21046;&#19979;&#38754;&#36825;&#27573;&#26469;&#28155;&#21152;&#26032;&#35760;&#24405;) --&gt;<br>
+&lt;div class="entry"&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;span class="date"&gt;&#128197; 1&#26376;21&#26085;&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;span class="location"&gt;&#128205; &#22806;&#26223;&#25293;&#25668; - &#20844;&#22253;&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;span class="amount"&gt;+100.00 &#20803;&lt;/span&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div&gt;&#31867;&#22411;&#65306;&#26381;&#21153;&#22411;&#20860;&#32844;&#65288;&#25668;&#24433;&#21161;&#25163;&#65289;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; <br>
+&nbsp;&nbsp;&nbsp; &lt;div class="show-btn" onclick="toggleImg(this)"&gt;&#10133; &#28857;&#20987;&#26597;&#30475;&#29616;&#22330;&#22270;&lt;/div&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;div class="img-container"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;!-- &#36825;&#37324;&#25918;&#22270;&#29255;&#38142;&#25509;&#65292;&#26684;&#24335;&#65306;&lt;img src="&#22270;&#29255;&#32593;&#22336;"&gt; --&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;!-- &lt;img src="https://via.placeholder.com/300" alt="&#31034;&#20363;&#22270;"&gt; --&gt;<br>
+&nbsp;&nbsp;&nbsp; &lt;/div&gt;<br>
+&lt;/div&gt;<br>
+&lt;!-- &#20363;&#23376;&#32467;&#26463; --&gt;<br>
+<br>
+&lt;script&gt;<br>
+function toggleImg(btn) {<br>
+&nbsp;&nbsp;&nbsp; var imgContainer = btn.nextElementSibling;<br>
+&nbsp;&nbsp;&nbsp; if (imgContainer.style.maxHeight) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; imgContainer.style.maxHeight = null;<br>
+&nbsp;&nbsp;&nbsp; } else {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; imgContainer.style.maxHeight = imgContainer.scrollHeight + "px";<br>
+&nbsp;&nbsp;&nbsp; }<br>
+}<br>
+&lt;/script&gt;<br>
+<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;</div>
+</body>
+</html>
